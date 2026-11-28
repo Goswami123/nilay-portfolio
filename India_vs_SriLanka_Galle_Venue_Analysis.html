@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India vs Sri Lanka &mdash; Galle Test Venue Analysis | Nilay Goswami</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#525659;color:#e8eaed;font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif}
+.bar{position:sticky;top:0;z-index:20;height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 clamp(10px,2vw,20px);background:#323639;box-shadow:0 1px 4px rgba(0,0,0,.5)}
+.bar .name{font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1 1 0;min-width:0}
+.bar .mid{display:flex;align-items:center;gap:8px;font-size:.9rem;white-space:nowrap}
+.bar .pg{background:#202124;border-radius:4px;padding:5px 10px;min-width:70px;text-align:center}
+.bar .zoom{display:flex;align-items:center;gap:6px;flex:1 1 0;justify-content:flex-end}
+.bar button{background:transparent;border:0;color:#e8eaed;width:32px;height:32px;border-radius:50%;font-size:1.2rem;line-height:1;cursor:pointer}
+.bar button:hover{background:rgba(255,255,255,.12)}
+.bar .z{font-size:.85rem;min-width:46px;text-align:center}
+main{width:min(1000px,calc(100% - 24px));margin:0 auto;padding:12px 0 40px;display:grid;gap:10px;transition:width .15s}
+.slide{position:relative;width:100%;aspect-ratio:100/55;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.55);background:#0c1214}
+.slide>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.clip{position:absolute;object-fit:fill;background:#000;border:0}
+@media (max-width:640px){.bar .name{display:none}.bar .zoom{flex:0 0 auto}}
+
+.p{container-type:inline-size;position:absolute;inset:0;overflow:hidden;background:#0c1214;color:#e9e4d8;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.p *{box-sizing:border-box}.serif{font-family:Georgia,"Times New Roman",serif;font-weight:700}.mono{font-family:ui-monospace,Consolas,monospace}
+.hd{display:flex;justify-content:space-between;align-items:center;padding:1.6cqw 2.2cqw;background:#0a1012}
+.hd .l{display:flex;gap:1.1cqw;align-items:center}.logo{width:2.4cqw;height:2.4cqw;border-radius:.6cqw;background:linear-gradient(135deg,#e8933a,#c4572d);display:grid;place-items:center;font-size:.85cqw;font-weight:700;color:#fff}
+.hd h1{margin:0;font-size:1.5cqw}.hd .s{font-size:.8cqw;color:#c9c3b6;margin-top:.2cqw}.hd .r{font-size:.66cqw;color:#5f8a8c;text-align:right;line-height:1.5}
+.dots{height:.3cqw;background:repeating-linear-gradient(90deg,#c4572d 0 .25cqw,transparent .25cqw .5cqw);opacity:.9}
+.fb{display:flex;align-items:center;gap:.9cqw;padding:.9cqw 2.2cqw;background:#121b1e;border-bottom:1px solid #1d2a2d;font-size:.66cqw;letter-spacing:.12em;color:#6d7e80}
+.pill{background:linear-gradient(180deg,#d4622f,#b9481f);color:#fff;border-radius:99px;padding:.55cqw 1.1cqw;font-size:.82cqw;font-weight:700;letter-spacing:0;box-shadow:0 .2cqw .6cqw rgba(196,87,45,.4)}
+.ct{padding:1.8cqw 6.5cqw 0;display:grid;gap:1.1cqw}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1cqw}.g2{display:grid;grid-template-columns:1fr 1fr;gap:1.1cqw}.g2b{display:grid;grid-template-columns:1.16fr 1fr;gap:1.1cqw}
+.k,.c{background:#162023;border:1px solid #243236;border-radius:.7cqw}
+.k{padding:1.1cqw 1.2cqw;border-top:.15cqw solid var(--a)}.k .t{font-size:.66cqw;letter-spacing:.12em;font-weight:700;color:#c9c3b6}.k .v{font-size:2.6cqw;margin:.5cqw 0 .35cqw}.k .v small{font-size:.8cqw;color:#8a8576;margin-left:.2cqw}.k .f{font-size:.62cqw;color:#5f7274}
+.c{padding:1.1cqw 1.3cqw}.c h3{margin:0;font-size:1.05cqw}.c .sub{font-size:.7cqw;color:#6d7e80;margin:.3cqw 0 .9cqw}
+.tr{display:grid;grid-template-columns:7.4cqw 1fr 3.4cqw;gap:.8cqw;align-items:center;font-size:.8cqw;margin:.55cqw 0}.trk{position:relative;height:1.35cqw;background:#1e2b2e;border-radius:.25cqw;overflow:hidden}.trk i{display:block;height:100%;background:linear-gradient(180deg,#d4622f,#b9481f)}.trk em{position:absolute;right:.5cqw;top:0;line-height:1.35cqw;font-style:normal;font-size:.55cqw;color:#6d7e80}.tr b{font-size:.62cqw;color:#c4572d}
+.lg{font-size:.62cqw;color:#8a9a9c;margin-top:.7cqw}.lg i{display:inline-block;width:.55cqw;height:.55cqw;background:#c4572d;margin-right:.3cqw}.lg i+span+i{background:#26363a;margin-left:.9cqw}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:.9cqw}.vm div{background:#0d1517;border:1px solid #243236;border-top:.15cqw solid #c9a227;border-radius:.5cqw;padding:1cqw;text-align:center;min-height:7.2cqw}.vm b{display:block;font-family:Georgia,serif;font-size:1.6cqw;color:#e0b94a;margin:.3cqw 0 .6cqw}.vm span{font-size:.62cqw;color:#a9a597;line-height:1.5;display:block}
+.ch{position:relative;height:10.5cqw;margin-top:.3cqw}.ch .gl{position:absolute;left:2.2cqw;right:0;top:0;height:7.6cqw;background:repeating-linear-gradient(180deg,#26363a 0 1px,transparent 1px 25%);border-bottom:1px solid #26363a}
+.ch .ax{position:absolute;left:0;top:-.4cqw;height:7.6cqw;display:flex;flex-direction:column;justify-content:space-between;font:.55cqw ui-monospace,monospace;color:#5f7274}
+.cols{position:absolute;left:2.2cqw;right:0;top:0;height:10.5cqw;display:flex;justify-content:space-around}.col{width:20%;position:relative;height:100%}
+.bb{position:absolute;left:50%;bottom:2.9cqw;width:2.2cqw;margin-left:-1.1cqw;border-radius:.1cqw .1cqw 0 0;background:linear-gradient(90deg,var(--b1) 78%,var(--b2) 78%)}.bb:before{content:"";position:absolute;left:0;right:0;top:-.35cqw;height:.35cqw;background:var(--b3);transform:skewX(-35deg)}
+.col .n{position:absolute;bottom:1.5cqw;left:0;right:0;text-align:center;font:700 .75cqw Georgia,serif}.col .l{position:absolute;bottom:.5cqw;left:0;right:0;text-align:center;font:.55cqw ui-monospace,monospace;color:#5f7274;text-transform:uppercase}
+.nt{font-size:.66cqw;color:#6d7e80;margin-top:.4cqw}
+.p2{container-type:inline-size;position:absolute;inset:0;background:#0c1214;color:#e9e4d8;font-family:Georgia,"Times New Roman",serif;padding:4.2cqw 4.5cqw}
+.p2 h2{margin:0;font-size:2.4cqw}.p2 .sub{margin:.4cqw 0 0;font:1.3cqw system-ui,sans-serif;color:#8a9a9c}
+.p2 .row{display:grid;grid-template-columns:1fr 1fr;gap:2cqw;margin-top:2.6cqw}
+.p2 .card{background:#162023;border:1px solid #243236;border-radius:.9cqw;padding:2cqw 2.2cqw}
+.p2 h3{margin:0;font-size:1.9cqw}.p2 .card .sub{margin-bottom:1.6cqw}
+.p2 .it{display:grid;grid-template-columns:15cqw 1fr 5cqw;align-items:center;gap:1.2cqw;margin:1.1cqw 0;font:1.35cqw system-ui,sans-serif}
+.p2 .tr2{height:1.9cqw;background:#1e2b2e;border-radius:.3cqw;overflow:hidden}.p2 .tr2 i{display:block;height:100%;border-radius:.3cqw}
+.p2 .it b{text-align:right;font-family:Georgia,serif;font-size:1.6cqw}
+.p2 .ft{position:absolute;bottom:2.4cqw;left:4.5cqw;font:1.1cqw ui-monospace,monospace;color:#6c7d80}
+</style></head><body>
+<div class="bar"><div class="name">India vs Sri Lanka &mdash; Galle Test Venue Analysis</div><div class="mid"><span class="pg" id="pg">1 / 2</span></div><div class="zoom"><button id="zo" aria-label="Zoom out">&minus;</button><span class="z" id="zv">100%</span><button id="zi" aria-label="Zoom in">+</button></div></div>
+<main>
+<section class="slide" id="s1"><div class="p">
+<div class="hd"><div class="l"><div class="logo">VA</div><div><h1 class="serif">Venue Analytics</h1><div class="s">Sri Lanka Test grounds &mdash; win record, toss impact &amp; wear-pattern</div></div></div><div class="r mono">Report generated from ball-by-ball dataset<br>Test cricket only</div></div>
+<div class="dots"></div>
+<div class="fb mono"><span>GROUND</span><span class="pill">Galle International Stadium</span><span>SEASONS</span><span class="pill">2016/17 &ndash; 2024/25</span><span>TESTS</span><span class="pill">20</span></div>
+<div class="ct">
+<div class="g4">
+<div class="k" style="--a:#c4572d"><div class="t mono">SRI LANKA WIN RATE</div><div class="v serif">55.0%</div><div class="f mono">W11 &middot; L9 across 20 Tests</div></div>
+<div class="k" style="--a:#8a8576"><div class="t mono">WIN RATE WHEN TOSS WON</div><div class="v serif">57.1%</div><div class="f mono">W8 &middot; L6, n=14 tosses won</div></div>
+<div class="k" style="--a:#2d9b7f"><div class="t mono">WICKETS TO SPIN</div><div class="v serif">86.9%</div><div class="f mono">of 464 classified bowlers</div></div>
+<div class="k" style="--a:#c9a227"><div class="t mono">AVG VICTORY MARGIN</div><div class="v serif">187.5<small>run</small></div><div class="f mono">or 6.6 wkts when chasing (n=7)</div></div></div>
+<div class="g2b"><div class="c"><h3 class="serif">Win / loss by toss result</h3><div class="sub">Sri Lanka as host, 20 Tests</div><div class="tr"><span>Overall (n=20)</span><div class="trk"><i style="width:55.0%"></i><em>45.0% L</em></div><b class="mono">55.0% W</b></div><div class="tr"><span>Won toss (n=14)</span><div class="trk"><i style="width:57.1%"></i><em>42.9% L</em></div><b class="mono">57.1% W</b></div><div class="tr"><span>Lost toss (n=6)</span><div class="trk"><i style="width:50.0%"></i><em>50.0% L</em></div><b class="mono">50.0% W</b></div><div class="lg"><i></i><span>Win %</span><i></i><span>Loss %</span></div></div>
+<div class="c"><h3 class="serif">Victory margins</h3><div class="sub">All 20 Tests at this ground, either team</div><div class="vm"><div><b>187.5 runs</b><span>13 matches &mdash; losing side bowled out short of the target, by this many runs on average</span></div><div><b>6.6 wkts</b><span>7 matches &mdash; winning side chased the target down with this many wickets left, on average</span></div></div></div></div>
+<div class="g2"><div class="c"><h3 class="serif">Spin&rsquo;s share of wickets &mdash; innings by innings</h3><div class="sub">Pitch breaks up as the Test wears on</div><div class="ch"><div class="ax"><span>100%</span><span>75%</span><span>50%</span><span>25%</span></div><div class="gl"></div><div class="cols"><div class="col"><div class="bb" style="height:5.42cqw;--b1:#2d9b7f;--b2:#1d6e59;--b3:#5fc2a6"></div><div class="n">71.3%</div><div class="l">Inn 1</div></div><div class="col"><div class="bb" style="height:6.57cqw;--b1:#2d9b7f;--b2:#1d6e59;--b3:#5fc2a6"></div><div class="n">86.5%</div><div class="l">Inn 2</div></div><div class="col"><div class="bb" style="height:7.04cqw;--b1:#2d9b7f;--b2:#1d6e59;--b3:#5fc2a6"></div><div class="n">92.6%</div><div class="l">Inn 3</div></div><div class="col"><div class="bb" style="height:7.27cqw;--b1:#2d9b7f;--b2:#1d6e59;--b3:#5fc2a6"></div><div class="n">95.7%</div><div class="l">Inn 4</div></div></div></div><div class="nt mono">Overall: 86.9% of identifiable wickets to spin, n=464 classified bowlers</div></div>
+<div class="c"><h3 class="serif">Avg innings score</h3><div class="sub">Runs, by innings order</div><div class="ch"><div class="ax"><span>400</span><span>300</span><span>200</span><span>100</span></div><div class="gl"></div><div class="cols"><div class="col"><div class="bb" style="height:7.09cqw;--b1:#d1a52a;--b2:#9a7416;--b3:#f0cd5c"></div><div class="n">373</div><div class="l">1st</div></div><div class="col"><div class="bb" style="height:5.78cqw;--b1:#d1a52a;--b2:#9a7416;--b3:#f0cd5c"></div><div class="n">304</div><div class="l">2nd</div></div><div class="col"><div class="bb" style="height:4.83cqw;--b1:#d1a52a;--b2:#9a7416;--b3:#f0cd5c"></div><div class="n">254</div><div class="l">3rd</div></div><div class="col"><div class="bb" style="height:3.29cqw;--b1:#d1a52a;--b2:#9a7416;--b3:#f0cd5c"></div><div class="n">173</div><div class="l">4th</div></div></div></div></div></div>
+</div></div></section>
+<section class="slide"><div class="p2"><h2>Venue Analytics</h2><p class="sub">Galle International Stadium &mdash; top performers at the ground</p><div class="row"><div class="card"><h3>Top wicket-takers</h3><p class="sub">Career wickets at this ground</p><div class="it"><span>NGRP Jayasuriya</span><div class="tr2"><i style="width:100.0%;background:#c4572d"></i></div><b>80</b></div><div class="it"><span>RTM Mendis</span><div class="tr2"><i style="width:80.0%;background:#c4572d"></i></div><b>64</b></div><div class="it"><span>L Embuldeniya</span><div class="tr2"><i style="width:40.0%;background:#c4572d"></i></div><b>32</b></div><div class="it"><span>MDK Perera</span><div class="tr2"><i style="width:35.0%;background:#c4572d"></i></div><b>28</b></div><div class="it"><span>NM Lyon</span><div class="tr2"><i style="width:31.2%;background:#c4572d"></i></div><b>25</b></div></div><div class="card"><h3>Top run-scorers</h3><p class="sub">Career runs at this ground</p><div class="it"><span>FDM Karunaratne</span><div class="tr2"><i style="width:100.0%;background:#c9a227"></i></div><b>1634</b></div><div class="it"><span>BKG Mendis</span><div class="tr2"><i style="width:86.3%;background:#c9a227"></i></div><b>1410</b></div><div class="it"><span>LD Chandimal</span><div class="tr2"><i style="width:78.8%;background:#c9a227"></i></div><b>1287</b></div><div class="it"><span>AD Mathews</span><div class="tr2"><i style="width:77.5%;background:#c9a227"></i></div><b>1266</b></div><div class="it"><span>DM de Silva</span><div class="tr2"><i style="width:55.1%;background:#c9a227"></i></div><b>901</b></div></div></div><div class="ft">Galle International Stadium &middot; n = 20 Tests &middot; Seasons 2016/17 &ndash; 2024/25</div></div></section>
+</main>
+<script>
+(function(){
+var slides=[].slice.call(document.querySelectorAll(".slide")),pg=document.getElementById("pg"),tick=false;
+function upd(){var mid=innerHeight/2,cur=0;for(var i=0;i<slides.length;i++){if(slides[i].getBoundingClientRect().top<=mid)cur=i;else break}pg.textContent=(cur+1)+" / "+slides.length;tick=false}
+addEventListener("scroll",function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener("resize",upd);upd();
+var z=100,main=document.querySelector("main"),zv=document.getElementById("zv");
+function setZ(n){z=Math.max(50,Math.min(200,n));main.style.width=z<=100?"min("+(10*z)+"px,calc(100% - 24px))":(10*z)+"px";zv.textContent=z+"%";upd()}
+document.getElementById("zi").onclick=function(){setZ(z+25)};
+document.getElementById("zo").onclick=function(){setZ(z-25)};
+})();
+</script>
+</body></html>
